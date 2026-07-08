@@ -55,7 +55,7 @@ def greet(
     # Providing a default value makes the argument optional
     # 'greeting' is optional because it has a default value
     # Can attach a description to an argument (useful for the LLM)
-    # Annotated adds descriptions to parameters for the LLM
+    # Annotated adds descriptions to parameters / We can also do this using Docstring
     return f"{greeting}, {name}!"
 
 @mcp.tool()
